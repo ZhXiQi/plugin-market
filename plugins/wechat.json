@@ -8,5 +8,9 @@
   "categories": ["integration", "messaging"],
   "compatibility": {
     "botmux": ">=3.56.0"
+  },
+  "distribution": {
+    "type": "github-release",
+    "repo": "ZhXiQi/botmux-plugin-wechat"
   }
 }
